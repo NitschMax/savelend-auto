@@ -1,0 +1,16 @@
+# Secrets and personal data, never commit
+credentials.json
+client_secret_*.json
+token.json
+config.json
+.browser_profile/
+logs/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+CLAUDE.md

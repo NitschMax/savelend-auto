@@ -1,0 +1,8 @@
+{
+  "email": "your-savelend-login@example.com",
+  "source_account": "Primär",
+  "min_amount": 1.0,
+  "max_amount": 20000.0,
+  "bank_account_hint": "",
+  "pin_timeout_s": 180
+}
